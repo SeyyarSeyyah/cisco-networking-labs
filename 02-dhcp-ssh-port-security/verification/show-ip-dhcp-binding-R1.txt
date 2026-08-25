@@ -1,0 +1,6 @@
+R1#show ip dhcp binding 
+IP address       Client-ID/              Lease expiration        Type
+                 Hardware address
+192.168.10.101   0006.2A6E.C582           --                     Automatic
+192.168.10.100   0090.2B5B.3172           --                     Automatic
+R1#

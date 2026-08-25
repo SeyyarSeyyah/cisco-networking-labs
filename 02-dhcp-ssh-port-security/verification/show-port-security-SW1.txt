@@ -1,0 +1,40 @@
+SW1#show ip ssh 
+SSH Enabled - version 2.0
+Authentication timeout: 120 secs; Authentication retries: 3
+SW1#show po
+SW1#show port-security 
+Secure Port MaxSecureAddr CurrentAddr SecurityViolation Security Action
+               (Count)       (Count)        (Count)
+--------------------------------------------------------------------
+        Fa0/2        1          1                 0         Shutdown
+        Fa0/3        1          1                 0         Shutdown
+----------------------------------------------------------------------
+SW1#show port-security interface fa0/2
+Port Security              : Enabled
+Port Status                : Secure-up
+Violation Mode             : Shutdown
+Aging Time                 : 0 mins
+Aging Type                 : Absolute
+SecureStatic Address Aging : Disabled
+Maximum MAC Addresses      : 1
+Total MAC Addresses        : 1
+Configured MAC Addresses   : 0
+Sticky MAC Addresses       : 1
+Last Source Address:Vlan   : 0090.2B5B.3172:10
+Security Violation Count   : 0
+
+SW1#show port-security interface fa0/3
+Port Security              : Enabled
+Port Status                : Secure-up
+Violation Mode             : Shutdown
+Aging Time                 : 0 mins
+Aging Type                 : Absolute
+SecureStatic Address Aging : Disabled
+Maximum MAC Addresses      : 1
+Total MAC Addresses        : 1
+Configured MAC Addresses   : 0
+Sticky MAC Addresses       : 1
+Last Source Address:Vlan   : 0006.2A6E.C582:10
+Security Violation Count   : 0
+
+SW1#
