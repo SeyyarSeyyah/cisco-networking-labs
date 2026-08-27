@@ -1,0 +1,11 @@
+spanning-tree mode mst
+
+spanning-tree mst configuration
+ name LAB03
+ revision 1
+ instance 1 vlan 10,20
+ instance 2 vlan 30,40
+ exit
+
+spanning-tree mst 1 priority 24576
+spanning-tree mst 2 priority 28672

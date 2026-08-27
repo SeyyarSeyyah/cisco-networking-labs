@@ -1,0 +1,17 @@
+SW2 After Gi0/1 Shutdown
+
+SW2#show spanning-tree vlan 10
+
+VLAN0010
+
+  Spanning tree enabled protocol rstp
+
+  Root ID    Priority    24586
+             Address     00D0.D3AC.8997
+             Cost        8
+             Port        26(GigabitEthernet0/2)
+
+Interface        Role Sts Cost      Prio.Nbr Type
+---------------- ---- --- --------- -------- --------------------------------
+Fa0/1            Desg FWD 19        128.1    P2p
+Gi0/2            Root FWD 4         128.26   P2p

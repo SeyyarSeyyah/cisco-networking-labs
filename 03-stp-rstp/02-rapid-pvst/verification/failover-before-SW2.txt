@@ -1,0 +1,6 @@
+SW2 Normal State
+
+Gi0/1 = Root FWD
+Gi0/2 = Altn BLK
+
+Root Path Cost = 4
