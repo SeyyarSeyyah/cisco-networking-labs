@@ -15,7 +15,7 @@ The goal of this repository is to demonstrate practical understanding of Cisco n
 | 01 | [VLAN & Inter-VLAN Routing](01-vlan-inter-vlan-routing/) | VLAN, 802.1Q, Trunking, Router-on-a-Stick | Completed |
 | 02 | DHCP, SSH & Port Security | DHCP, SSH, Switch Security | Completed |
 | 03 | STP / RSTP | Spanning Tree, Root Bridge, Port Roles | Completed |
-| 04 | EtherChannel / LACP | Link Aggregation, LACP | Planned |
+| 04 | EtherChannel / LACP | Link Aggregation, LACP | Completed |
 | 05 | OSPF Single Area | OSPF, Routing Tables, Adjacencies | Planned |
 | 06 | Access Control Lists | Standard & Extended ACL | Planned |
 | 07 | NAT / PAT | NAT, PAT, Overload | Planned |
